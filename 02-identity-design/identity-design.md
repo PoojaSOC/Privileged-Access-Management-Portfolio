@@ -128,6 +128,7 @@ During activation, she must complete the required MFA verification and provide a
 This approach helps avoid giving Sarah permanent administrator access when she only needs it occasionally.
 
 The access-flow diagram will show how these identities, groups, roles and resources are connected.
+![Sarah's Privileged Access Flow](./access-flow-diagram.png)
 
 ## 8. Design Considerations
 
