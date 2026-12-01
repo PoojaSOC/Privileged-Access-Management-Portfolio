@@ -115,13 +115,9 @@ Permission inheritance was separated for this library so that ordinary project m
 
 ### Evidence – Confidential Document Library
 
-![Unique Library Permissions](../screenshots-sanitised/Exercise8_01.png)
+![Unique Library Permissions](../screenshots-sanitised/Exercise8_01_Unique_Permissions.png)
 
-![Executive User Access](../screenshots-sanitised/Exercise8_02.png)
-
-![Project Member Access Denied](../screenshots-sanitised/Exercise8_03.png)
-
-![Project Visitor Access Denied](../screenshots-sanitised/Exercise8_04.png)
+![Executive User Access](../screenshots-sanitised/Exercise8_02_Executive_Access.png)
 
 ## 7. Access Flow
 
