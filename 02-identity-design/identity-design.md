@@ -42,6 +42,16 @@ I created five security groups to organise administrator and resource access.
 
 The groups have separate purposes so that administrator access is not mixed with normal project permissions.
 
+
+### Evidence – Security Groups
+
+The screenshots below show the security groups I created in Microsoft Entra ID for privileged administration and Project Phoenix access.
+
+![Security Groups Overview](../screenshots-sanitised/02-Security-Groups-Overview.png)
+
+![Security Group Details](../screenshots-sanitised/03-Security-Group-Details.png)
+
+
 ## 4. Privileged Role Design
 
 The privileged role used in this scenario is SharePoint Administrator.
