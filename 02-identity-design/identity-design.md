@@ -91,6 +91,12 @@ These groups provide a way to manage access based on each user's responsibilitie
 
 Sarah's temporary SharePoint Administrator role is separate from her permissions as a Project Phoenix site user. Having the administrator role should not automatically give her unnecessary access to project documents.
 
+### Evidence – Project Phoenix Access
+
+![Project Phoenix SharePoint Permissions](../screenshots-sanitised/20-ProjectPhoenix-SharePoint-Permissions.png)
+
+![Project Phoenix Group Members](../screenshots-sanitised/21-ProjectPhoenix-Microsoft365-Group-Members.png)
+
 ## 6. Confidential Document Library
 
 A separate library called **Executive Confidential Documents** was used for sensitive project documents.
