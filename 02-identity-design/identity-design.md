@@ -71,6 +71,11 @@ The activation settings configured in the lab were:
 | Notifications | Enabled |
 
 Approval was not enabled in this lab configuration. The activation requirements included MFA and justification.
+### Evidence – Privileged Access Management
+
+![PIM SharePoint Role Settings](../screenshots-sanitised/10-PIM-SharePoint-Role-Settings.png)
+
+![Sarah Eligible SharePoint Administrator Assignment](../screenshots-sanitised/11-Sarah-Eligible-SharePoint-Admin.png)
 
 ## 5. Project Phoenix Access Design
 
