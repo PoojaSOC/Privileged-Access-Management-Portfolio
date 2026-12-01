@@ -1,8 +1,9 @@
+
 # Business Requirements – Privileged Access and SharePoint Administration
 
 ## 1. Project Overview
 
-This project is about managing administrator access in Microsoft 365 and making sure users only have the permissions they need.
+This project focuses on managing administrator access in Microsoft 365 and making sure users only have the permissions they need.
 
 The scenario involves Sarah Fernando, a Senior IT Support Engineer who sometimes needs to manage SharePoint. Instead of giving her permanent administrator access, I worked on using Microsoft Entra Privileged Identity Management (PIM) to provide temporary access when required.
 
@@ -10,18 +11,18 @@ I also worked on setting up permissions for a SharePoint site called Project Pho
 
 ## 2. Business Scenario
 
-Sarah needs to carry out a few SharePoint administration tasks as part of her support responsibilities. These include creating the Project Phoenix site, managing its permissions and helping recover business documents from a former employee's OneDrive.
+Sarah needs to carry out several SharePoint administration tasks as part of her support responsibilities. These include creating the Project Phoenix site, managing its permissions and helping recover business documents from a former employee's OneDrive.
 
-She does not need administrator access every day. Giving her a permanently active administrator role would create unnecessary risk.
+She does not need administrator access every day. Giving her a permanently active administrator role would create unnecessary security risks.
 
-The requirement is to let Sarah request temporary SharePoint Administrator access when she needs it. The activation should require MFA and a reason for the request, and the access should be limited to a set period.
+The requirement is to allow Sarah to activate temporary SharePoint Administrator access when needed. The planned activation controls include MFA verification, a reason for the request and a limited activation period.
 
 ## 3. Project Requirements
 
 The following requirements were identified before starting the implementation:
 
 - Sarah should have a standard user account when she is not performing administrative tasks.
-- SharePoint Administrator should be assigned as an eligible role through PIM, not as permanent active access.
+- SharePoint Administrator should be assigned as an eligible role through PIM, rather than permanent active access.
 - MFA and justification should be required when Sarah activates the role.
 - The maximum activation period should be two hours.
 - Approval should be enabled if a separate approver is available in the lab.
@@ -47,7 +48,7 @@ Separating these groups makes permission management easier and helps keep admini
 
 ## 5. Security Controls
 
-The project uses the following security controls:
+The project uses the following planned security controls:
 
 | Security control | Planned configuration |
 |---|---|
@@ -63,6 +64,8 @@ The project uses the following security controls:
 | Emergency access | Excluded from the learner policy |
 | Audit records | Reviewed to track access and changes |
 
+These are the intended security requirements. Actual configuration results and any limitations are documented separately in the implementation and validation sections.
+
 ## 6. Scope of Work
 
 The practical work covers the following areas:
@@ -77,16 +80,22 @@ The practical work covers the following areas:
 - Working through the former-employee OneDrive recovery process.
 - Reviewing Conditional Access settings and audit records.
 
-## 7. Expected Outcome
+## 7. Expected Outcomes
 
 By the end of the project, Sarah should be able to activate SharePoint Administrator access when required without having the role permanently active.
 
 Project Phoenix users should only have the permissions needed for their responsibilities. Access to confidential documents should be restricted, and any temporary OneDrive access used for recovery should be removed once the task is complete.
 
-I will document the practical results separately, including the access tests and screenshots collected during the lab.
+The practical results, including access tests, findings and screenshots, are documented separately in this portfolio.
 
 ## 8. Lab Environment
 
 The work was completed in a Microsoft 365 training environment using fictional accounts. The screenshots and results in this portfolio relate to that lab.
 
-Where a feature was unavailable or a test could not be completed, I will explain that rather than presenting it as a successful result.
+Where a feature was unavailable or a test could not be completed, I have documented the limitation rather than presenting it as a successful result.
+
+## 9. Document Summary
+
+This document defines the business problem, project requirements, planned security controls and expected outcomes for the Privileged Access and SharePoint Administration scenario.
+
+The implementation and validation documents provide the practical results and explain any differences between the original requirements and what was achieved in the lab.
