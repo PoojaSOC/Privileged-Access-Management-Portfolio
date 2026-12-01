@@ -29,13 +29,13 @@ Security Considerations
 - Review sign-in details carefully and distinguish a fresh MFA challenge from an MFA claim in a token.
 - Do not publish authentication secrets, recovery codes or personal authentication details.
 Implementation Evidence
-Evidence 1 – Sarah’s authentication methods and MFA registration status
+Evidence 1 – Sarah’s authentication methods overview
 
 Evidence 2 – Authenticator setup
 
-Evidence 3 – Authentication readiness
+Evidence 3 – Initial authentication-method status before registration
 
-Evidence 4 – Sarah’s sign-in authentication details
+Evidence 4 – Additional MFA overview evidence
 
 Phase 2 – PIM SharePoint Administrator Configuration
 Business Requirement
