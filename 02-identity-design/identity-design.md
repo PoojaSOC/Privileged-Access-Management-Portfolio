@@ -22,9 +22,11 @@ The support account used in this scenario is:
 | PIM assignment | Eligible |
 | Permanent active administrator access | Not intended |
 
-Sarah uses a standard account for everyday activities. When she needs to carry out SharePoint administration, she can request activation of the eligible SharePoint Administrator role through PIM.
+Sarah Fernando was created as a standard user in Microsoft Entra ID. Her account is used for normal activities, while SharePoint Administrator access is managed separately through PIM. This allows her to request temporary administrator access when required.
 
-![Sarah Fernando User Account](../screenshots-sanitised/EXACT-FILENAME.png)
+### Evidence
+
+![Sarah Fernando User Account](../screenshots-sanitised/01-Sarah-Fernando-User-Created.png)
 
 ## 3. Security Groups
 
