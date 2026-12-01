@@ -131,10 +131,10 @@ The access-flow diagram will show how these identities, groups, roles and resour
 
 ## 8. Design Considerations
 
-The main consideration throughout this project was to keep administrator access separate from everyday resource access.
+While working on this project, I focused on keeping administrator access separate from normal user access.
 
-A user who needs to manage SharePoint should not automatically receive access to every project document. Similarly, ordinary project membership should not provide administrator privileges.
+I used PIM so Sarah could activate the SharePoint Administrator role only when she needed it. MFA, justification and a two-hour activation limit were included to add extra security.
 
-The design uses temporary role activation, separate security groups and restricted library permissions to support this approach.
+I also used separate security groups to manage Project Phoenix access. The Executive Confidential Documents library had its own permissions so ordinary project members and visitors could not automatically access sensitive information.
 
-The actual access tests and results will be recorded separately in the validation section of this portfolio.
+These settings helped me understand how least privilege can be applied in a Microsoft Entra ID and SharePoint environment.
