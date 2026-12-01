@@ -121,13 +121,11 @@ Permission inheritance was separated for this library so that ordinary project m
 
 ## 7. Access Flow
 
-The access model follows three main stages:
+Sarah uses her standard account for everyday work. When she needs to manage SharePoint, she can request activation of her eligible SharePoint Administrator role through PIM.
 
-1. Sarah signs in using her standard user account.
-2. When a SharePoint administration task is required, she requests activation of SharePoint Administrator through PIM. The configured activation requirements must be completed.
-3. Her administrator access ends when it is deactivated or expires.
+During activation, she must complete the required MFA verification and provide a reason for needing access. The role is available for up to two hours. After that, the temporary administrator access is deactivated.
 
-Project Phoenix permissions are managed separately through the Owners, Members and Visitors groups. Access to the confidential library is restricted to approved users.
+This approach helps avoid giving Sarah permanent administrator access when she only needs it occasionally.
 
 The access-flow diagram will show how these identities, groups, roles and resources are connected.
 
