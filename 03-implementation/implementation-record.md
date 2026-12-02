@@ -25,6 +25,8 @@ This implementation record describes the configuration work and supporting evide
 
 ---
 
+# Implementation Summary
+
 ## Phase 1 – MFA Registration and Verification
 
 ### Business Requirement
@@ -33,7 +35,8 @@ Sarah needed suitable authentication methods registered before using privileged 
 
 ### Platform and Navigation
 
-**Platform:** Microsoft Entra Admin Center  
+**Platform:** Microsoft Entra Admin Center
+
 **Navigation:** Identity → Users → Sarah Fernando → Authentication methods
 
 ### Implementation Activities
@@ -46,7 +49,9 @@ Sarah needed suitable authentication methods registered before using privileged 
 
 ### Configuration and Verification
 
-Sarah's user profile showed two authentication methods available. The sign-in evidence showed the authentication requirement as single-factor, with the additional detail that the MFA requirement was satisfied by a claim in the token. This indicates that the sign-in relied on an existing MFA claim; it does not prove that a new MFA prompt occurred during that particular sign-in.
+Sarah's user profile showed two authentication methods available. The sign-in evidence showed the authentication requirement as single-factor, with the additional detail that the MFA requirement was satisfied by a claim in the token.
+
+This indicates that the sign-in relied on an existing MFA claim; it does not prove that a new MFA prompt occurred during that particular sign-in.
 
 ### Security Considerations
 
@@ -118,6 +123,7 @@ Approval was not enabled because a separate approver was not configured in the l
 - Limit activation to the shortest practical period.
 - Keep notification and audit settings available for monitoring.
 - Do not describe approval as enforced when it was not configured.
+- Manage privileged access through the designated security group.
 
 ## Implementation Evidence
 
