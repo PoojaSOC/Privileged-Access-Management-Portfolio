@@ -56,7 +56,9 @@ The screenshots below show the security groups I created in Microsoft Entra ID f
 
 The privileged role used in this scenario is SharePoint Administrator.
 
-Sarah was configured with an eligible assignment through Microsoft Entra PIM. This means the role is available for her to activate when required rather than remaining permanently active.
+To manage administrator access, I used the security group `SG-PIM-SharePoint-Admins` in Microsoft Entra ID. Sarah Fernando was added to this group, and the group was assigned the eligible SharePoint Administrator role through Privileged Identity Management (PIM).
+
+This setup allows Sarah to activate administrator access when she needs to perform SharePoint administration tasks instead of having permanent active administrator privileges.
 
 The activation settings configured in the lab were:
 
@@ -91,6 +93,12 @@ These groups provide a way to manage access based on each user's responsibilitie
 
 Sarah's temporary SharePoint Administrator role is separate from her permissions as a Project Phoenix site user. Having the administrator role should not automatically give her unnecessary access to project documents.
 
+### Sarah Fernando's Group Membership
+
+Sarah Fernando was added as a direct member of `SG-ProjectPhoenix-Members`. This gives her normal Project Phoenix site access according to the permissions assigned to the Members group.
+
+Her privileged SharePoint Administrator access is managed separately through the `SG-PIM-SharePoint-Admins` group using Microsoft Entra PIM.
+
 ### Evidence – Project Phoenix Access
 
 ![Project Phoenix SharePoint Permissions](../screenshots-sanitised/20-ProjectPhoenix-SharePoint-Permissions.png)
@@ -100,6 +108,7 @@ Sarah's temporary SharePoint Administrator role is separate from her permissions
 ## 6. Confidential Document Library
 
 A separate library called **Executive Confidential Documents** was used for sensitive project documents.
+The intention was to restrict access to authorised users and prevent ordinary Project Phoenix members and visitors from accessing confidential information.
 
 The intended permission design is:
 
@@ -113,29 +122,51 @@ The intended permission design is:
 
 Permission inheritance was separated for this library so that ordinary project members and visitors would not automatically receive access to confidential documents.
 
+### Practical Observation
+
+During the practical exercise, I found that Sarah Fernando had Full Control access to the confidential library.
+
+This finding highlighted the importance of reviewing individual permissions and checking whether users have more access than they need.
+
+Sarah's Full Control permission should be reviewed to confirm whether it is appropriate for her responsibilities.
+
 ### Evidence – Confidential Document Library
 
 ![Unique Library Permissions](../screenshots-sanitised/Exercise8_01_Unique_Permissions.png)
 
 ![Executive User Access](../screenshots-sanitised/Exercise8_02_Executive_Access.png)
 
+![Sarah's Confidential Library Full Control](../screenshots-sanitised/14-Sarah-Confidential-Library-Full-Control.png)
+
+
 ## 7. Access Flow
 
-Sarah uses her standard account for everyday work. When she needs to manage SharePoint, she can request activation of her eligible SharePoint Administrator role through PIM.
+Sarah uses her standard account for everyday work. When she needs to perform SharePoint administration tasks, she can activate her eligible SharePoint Administrator role through Microsoft Entra Privileged Identity Management (PIM).
 
-During activation, she must complete the required MFA verification and provide a reason for needing access. The role is available for up to two hours. After that, the temporary administrator access is deactivated.
+The administrator role is managed through the `SG-PIM-SharePoint-Admins` security group. During activation, Sarah must complete the required MFA verification and provide a justification explaining why she needs administrator access.
 
-This approach helps avoid giving Sarah permanent administrator access when she only needs it occasionally.
+The maximum activation duration configured in the lab is two hours. Sarah can also deactivate the role earlier when she has completed her administrative tasks.
 
-The access-flow diagram will show how these identities, groups, roles and resources are connected.
+This approach helps reduce permanent administrator access and allows privileged permissions to be used only when required.
+
+The access-flow diagram below illustrates how the user identity, security groups, privileged role and SharePoint resources are connected.
+
+### Evidence – Privileged Access Flow
+
 ![Sarah's Privileged Access Flow](./access-flow-diagram.png)
 
 ## 8. Design Considerations
 
 While working on this project, I focused on keeping administrator access separate from normal user access.
 
-I used PIM so Sarah could activate the SharePoint Administrator role only when she needed it. MFA, justification and a two-hour activation limit were included to add extra security.
+I used Microsoft Entra PIM to manage Sarah's eligible SharePoint Administrator role through the `SG-PIM-SharePoint-Admins` security group. This allowed her to activate administrator access when required instead of having permanent active privileges.
 
-I also used separate security groups to manage Project Phoenix access. The Executive Confidential Documents library had its own permissions so ordinary project members and visitors could not automatically access sensitive information.
+MFA, justification and a two-hour maximum activation duration were included in the PIM settings to add extra security.
 
-These settings helped me understand how least privilege can be applied in a Microsoft Entra ID and SharePoint environment.
+I also used separate security groups to manage Project Phoenix access. Sarah's membership in the Project Phoenix Members group was separate from her privileged administrator access.
+
+The Executive Confidential Documents library had its own permissions so that ordinary project members and visitors would not automatically receive access to sensitive information.
+
+During testing, I identified that Sarah had Full Control access to the confidential library. This highlighted the importance of reviewing permissions and checking whether users have more access than they need.
+
+These activities helped me understand how least privilege can be applied in a Microsoft Entra ID and SharePoint environment.
